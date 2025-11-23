@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventiladores Artesanais- VentArt</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
+
+   
+</head>
+<body>
+    <header class="text-white py-3" >
+         <div class="container d-flex justify-content-between align-items-center">
+            <h1 class="titulo">
+            
+            </h1>
+                <a class="text-white mx-3 text-decoration-none"></a>
+        </div>
+        <div>
+            <nav>
+                <a class="about1" href="#about" >Sobre a VentArt</a>
+                <a  class="about2" href="#contact" >Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Resumo -->
+    <div class="conteudo">
+    <main>
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row aling-items-center">
+                <div class="col-md-6">
+                    <h2>Sobre nós:</h2>
+                    <p class="resumo">Ventilação... extravagante, elegante, e nem um pouco moderna, monte um ventilador ao seu gosto, desde que seja... épico. </p>
+                </div>
+        </div>
+    </section>
+
+
+    <!-- Seleção de ventiladores -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="fw-bold">Encomende seu ventilador artesanal</h2>
+            <p id= "lead" class="lead">Selecione a hélice, aro e estrutura que quiser:</p>
+        </div>
+    </section>
+
+    
+        <details id="details" class="details">
+            <summary>Hélices</summary>
+            
+            <button id="select1" class="select1"><img src="./assets/Hélice1.png" id="helice1" class="helice">Helice Solar</button>
+
+            <button id="select2" class="select1"><img src="./assets/Hélice2.png" id="helice2" class="helice">Helice Lunar</button>
+
+            <button id="select3" class="select1"><img src="./assets/Hélice3.png" id="helice3" class="helice">Helice Leo</button>
+
+        </details>
+        <details id="details" class="details">
+            <summary>Aros</summary>
+
+            <button id="select4" class="select2"><img src="./assets/Aro1.png" id="aro1" class="aro">Aro-motor Solar</button>
+
+            <button id="select5" class="select2"><img src="./assets/Aro2.png" id="aro2" class="aro">Aro-motor Lunar</button>
+
+            <button id="select6" class="select2"><img src="./assets/Aro3.png" id="aro3" class="aro">Aro-motor Leo</button>
+
+        </details>
+        <details id="details" class="details">
+            <summary>Estruturas</summary>
+
+            <button id="select7" class="select3"><img src="./assets/Estrutura1.png" id="estrutura1" class="estrutura">Estrutura Solar</button>
+
+            <button id="select8" class="select3"><img src="./assets/Estrutura2.png" id="estrutura2" class="estrutura">Estrutura Lunar</button>
+
+            <button id="select9" class="select3"><img src="./assets/Estrutura3.png" id="estrutura3" class="estrutura">Estrutura Leo</button>
+
+        </details>
+
+
+        <!-- Envio do pedido -->
+        <section id="contact" class="py-6">
+        <div class="container">
+            <h2 class="text-centerfw-bold">Entre em contato</h2>
+            <p class="text-center">Nos dê suas informações para efetuar a encomenda.</p>
+
+            <form id="whatsappForm" class="mt-4">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Seu Endereço</label>
+                    <input type="text" id="endereco" class="form-control" placeholder="Digite seu Endereço" required>
+                </div>
+                <div class="mb-3">
+                    <label for="name" class="form-label">Seu E-mail</label>
+                    <input type="text" id="email" class="form-control" placeholder="Digite seu email" required>
+                </div>
+
+                <button type="submit" class="btn">Enviar pedido pelo Whatsapp</button>
+            </form>
+        </div>
+        </section>
+
+    </main>
+    </div>
+
+     <footer class="bg-dark text-white text-center py-3">
+        <p class="m-0">&copy; by Paulo Ramalho 2025 - SENAI. Todos os direitos reservados.</p>
+    </footer>
+
+    <div>
+        <img src="./assets/logo.png" class="logo">
+    </div>
+
+
+    <!-- BOTÃO PARA SELEÇÃO DE PARTES -->
+    <script>
+        const botoesum = document.querySelectorAll(".select1");
+
+        botoesum.forEach(btn => {
+            btn.addEventListener("click", () => {
+            botoesum.forEach(b => b.classList.remove("ativo")); 
+            btn.classList.add("ativo");                       
+            });
+        });
+
+        const botoesdois = document.querySelectorAll(".select2");
+
+        botoesdois.forEach(btn => {
+            btn.addEventListener("click", () => {
+            botoesdois.forEach(b => b.classList.remove("ativo")); 
+            btn.classList.add("ativo");                       
+            });
+        });
+
+        const botoestres = document.querySelectorAll(".select3");
+
+        botoestres.forEach(btn => {
+            btn.addEventListener("click", () => {
+            botoestres.forEach(b => b.classList.remove("ativo")); 
+            btn.classList.add("ativo");                       
+            });
+        });
+    </script>
+
+    <!-- ENVIO DE INFORMAÇÕES -->
+    <script>
+        document.getElementById('whatsappForm').addEventListener('submit', function(e){
+            e.preventDefault();
+
+            const telefone = '5541988954274';
+            const helice_pedido = document.querySelector(".select1.ativo")?.innerText.trim();
+            const aro_pedido = document.querySelector(".select2.ativo")?.innerText.trim();
+            const estrutura_pedido = document.querySelector(".select3.ativo")?.innerText.trim();
+            const nome = document.getElementById('endereco').value;
+            const email = document.getElementById('email').value;
+            const text = `Pedido enviado. Partes: ${helice_pedido}, ${aro_pedido}, ${estrutura_pedido}.\nEndereço: ${nome},email: ${email}.`
+
+            const encodedText = encodeURIComponent(text);
+            const whatsappURL = `https://wa.me/${telefone}?text=${encodedText}`
+
+            window.open(whatsappURL,"_blank");
+        })
+    </script>
+
+</body>
+</html>

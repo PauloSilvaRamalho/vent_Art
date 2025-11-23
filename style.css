@@ -1,0 +1,185 @@
+
+html, body{
+    background-image: url("./assets/fundo.png");
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Poppins', 'sans-serif';
+    line-height: 1.5;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+
+header{
+    background-image: url("./assets/madeira2.png");
+    padding: 2rem;
+    color: rgb(255, 196, 0);
+    line-height: 0.5;   
+}
+
+.vento{
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+    position: absolute;
+    top: 0.3%;
+    left: 89.3%;
+}
+
+.logo{
+    width: 225px;
+    position: absolute;
+    top: 0.00001%;
+    left: 0.3%;
+}
+
+details{
+    color: white;
+    background-color: rgba(0, 0, 0, 0.644);
+    padding: 20px;
+    text-align: center;
+    margin: 0 auto;
+    width: 600px;
+}
+
+button{
+    width: 150px;
+    height: 150px;
+    background-color: black;
+    opacity: 1;
+    justify-content: center;
+    gap: 10px;
+    vertical-align: middle;
+}
+
+.helice{
+    width: 100px;
+}
+
+.aro{
+    width: 110px;
+}
+
+.estrutura{
+    width: 100px;
+}
+
+footer{
+    background-color: rgba(0, 0, 0, 0.644);
+    color: white;
+    text-align: center;
+    height: auto;
+    bottom: auto;
+}
+
+.about1{
+    line-height: 1.0;
+    text-align: center;
+    width: 50px;
+    color: white;
+    text-decoration: none;
+    left: 80%;
+    top: 3%;
+    position: absolute;
+}
+
+.about2{
+    text-align: center;
+    width: 50px;
+    color: white;
+    text-decoration: none;
+    left: 90%;
+    top: 4%;
+    position: absolute;
+}
+
+h2{
+    text-align: center;
+    background-image: url("./assets/madeira.png");
+    font-size: 2.5rem;
+    color: white;
+    width: 1000px;      
+    margin: auto;      
+   
+    border-radius: 10px;
+}
+
+.lead{
+  background-image: url("./assets/ouro.png");
+  width: 300px;        /* largura fixa */
+  margin: 0 auto;      /* centraliza horizontalmente */
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 20px;
+  
+}
+
+.resumo{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.644);
+    font-size: 1.5rem;
+    width: 300px;        
+    margin: 0 auto;      
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+section{
+    margin-bottom: 20px;
+}
+
+.container{
+    margin-top: 20px;
+}
+
+main{
+    background-color: rgba(0, 0, 0, 0.411);
+    width: 1000px;
+    height: 95%;        
+    margin: 0 auto;      
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.py-6{
+    background-color: rgba(0, 0, 0, 0.829);
+    height: 30%;
+}
+
+.py-5, .py-6{
+    text-align: center;
+    left: 50%;
+}
+
+.btn{
+    background-image: url("./assets/ouro.png");
+    color: white;
+    width: 100px;
+    height: 60px;
+}
+
+.select1, .select2, .select3{
+    color: white;
+}
+
+
+.select1.ativo{
+    background: #3c00c9;
+}
+
+.select2.ativo{
+    background: #3c00c9;
+}
+
+.select3.ativo{
+    background: #3c00c9;
+}
+
+.mb-3{
+    margin-bottom: 20px;
+}
